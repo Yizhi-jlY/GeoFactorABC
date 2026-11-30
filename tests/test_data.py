@@ -40,3 +40,27 @@ class TestArkitscenes(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestNoLeakage(unittest.TestCase):
+    def _rows(self):
+        q = np.r_[[0.0, 0.0, 0.5], np.log([1.0, 0.6, 1.0]), 0.0]
+        return [{"video_id": "v1", "frame": "42", "label": "chair", "object_id": "o9",
+                 "corners": cuboid(q)}]
+
+    def test_placeholder_pose_refused(self):
+        with self.assertRaises(ValueError):
+            ar.scene_from_annotations(self._rows(), "v1", [500, 500, 320, 240], ".", pose_by_frame={})
+
+    def test_gt_never_becomes_initial_state(self):
+        pose = {"42": [0, 0, 0, 0, 0, 0]}
+        scene = ar.scene_from_annotations(self._rows(), "v1", [500, 500, 320, 240], ".", pose)
+        self.assertEqual(scene["objects"], [])
+        self.assertEqual(len(scene["gt"]), 1)
+
+    def test_init_supplied_is_used_verbatim(self):
+        pose = {"42": [0, 0, 0, 0, 0, 0]}
+        q0 = [0.1, 0.1, 0.4, 0.0, -0.2, 0.0, 0.05]
+        scene = ar.scene_from_annotations(self._rows(), "v1", [500, 500, 320, 240], ".", pose,
+                                          init_q={"o0": q0})
+        np.testing.assert_allclose(scene["objects"][0]["q"], q0)
