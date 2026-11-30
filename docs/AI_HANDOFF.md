@@ -1,9 +1,19 @@
 # AI_HANDOFF（2026-11-30）
-课题 GeoFactorABC，用户决定 A/B/C 均开展且自行检查。本轮工作流 v2.2 的项目级 INDEX 在 REVIEW/00_project/INDEX.md。新 Agent 应先读 README、AGENTS.md、docs/00/01/02/03/04/05/06/07，运行 P0；当前可执行 NumPy/SciPy 核心已经验证。Qwen/SAM 与真实数据未验证，不能报训练完成。
+
+## 当前状态 · lf2 GPU 验收
+
+- Qwen3-VL-4B-Instruct 已在 lf2 的 3 号 RTX 4090 上以 BF16 运行，固定 revision 为 `ebb281ec70b05090aa6165b016eac8ec08e71b17`。虚拟环境、权重和合成数据都在 `~/local/geofactor`，完整运行目录为 `~/local/geofactor/runs/20261130-qwen3vl`。 [部署与复跑](../deploy/README.md)
+- 单图 1.66 秒，B 标签 smoke 9.69 秒、10/10 候选通过严格校验，峰值分配显存 8.56 GiB。 [Smoke 报告](../results/P1_qwen_lf2/smoke/report.json)
+- 四场景 B 的 JSON 可解析率为 4/4，完整标签通过率为 3/4。三个可配对场景的尺寸 MAPE 从 20.997% 降至 19.992%。seed 1203 漏标，另外两景排除了全部候选因子。 [P1 记录](../REVIEW/P1_pipeline/INDEX.md)
+- 27 项 CPU 单测已在本地和 lf2 复跑。模型验证范围为零样本推理，LoRA、真实公开数据评测与平面图读数实验仍待执行。 [CPU 记录](../results/P1_qwen_lf2/env/cpu-audit.json)
+
+## 项目入口
+
+课题 GeoFactorABC，用户决定 A/B/C 均开展且自行检查。本轮工作流 v2.2 的项目级 INDEX 在 REVIEW/00_project/INDEX.md。新 Agent 应先读 README、AGENTS.md、docs/00/01/02/03/04/05/06/07，然后运行 P0。NumPy/SciPy 核心已经验证，SAM 与真实数据仍待验证。
 ## 立即任务
-P0-GPU：独立安装 checkpoint 对应环境，确认模型图像尺寸/processor/输出坐标、实际 vision template assistant tokens、GPU memory，跑一次推理和两步 LoRA、记录日志。数据：ARKitScenes、3D-FRONT 选择有真值场景，做公开 split 与标注，不将房源弱标签视为真实尺寸。A：实现自动相机/plan/遮挡/association，逐个 residual 单测。B：训练正负 evidence，建立校准、info selection。C：生成多备选错误库，独立 guard 和测试，接 Qwen proposer/overlay；必须有 deterministic controls。之后忠实复现、统一 benchmark、P1/P2 逐步运行。任务具体接口在 06，baseline 优先级及原文在 04。
+已完成 checkpoint 推理和图像处理器检查。训练阶段还需验证 assistant token 掩码及两步 LoRA。数据工作包括在 ARKitScenes、3D-FRONT 选择有真值的公开 split，随后推进 A 的相机与户型输入、B 的标签校准和 C 的独立 guard 对照。接口见 06，基线与原文见 04。
 ## 状态
-已确认：问题、工作流、素材计数、P0 测试结果。未确认：论文部分原文 full tables/weights SHA、真实 pitch/yaw/尺度/标注、model execution/训练、正式公平比较/结果。待补齐的字段按 NOT_REPORTED/UNKNOWN 记。用户本轮要求生成框架，不要求正式重训、不发送业务照片。
+已确认的问题、工作流、素材计数和 P0 测试结果在项目级 REVIEW 中。部分外部论文原表及权重、真实相机参数、尺量与标注、模型训练和正式比较仍待验证。待补齐字段按 NOT_REPORTED/UNKNOWN 记。
 
 ---
 
@@ -22,7 +32,7 @@ P0-GPU：独立安装 checkpoint 对应环境，确认模型图像尺寸/process
 6. GitHub：https://github.com/Yizhi-jlY/GeoFactorABC （CI 模板在 `deploy/ci/ci.yml`，需带 workflow scope 的 token 才能启用）。
 
 ## 未完成
-- GPU：torch/transformers 安装、Qwen 权重下载与真实推理（服务器下载进行中，见 `~/gf_install.log`）。
+- GPU：LoRA 和正式训练仍待执行。已完成的推理验收见本文开头。
 - 真实公开数据（ARKitScenes/3D-FRONT）解析与评测；`data/` 目录尚未落地。
 - test split 未注入关联错误，C 无可修目标。
 - D 线属 ABCD 仓。

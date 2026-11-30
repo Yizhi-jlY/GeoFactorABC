@@ -27,14 +27,7 @@ python scripts/run_benchmark.py --dataset data/dataset --out results/P1_syntheti
 
 ## GPU / Qwen-VL
 
-```bash
-bash deploy/setup_server.sh Qwen/Qwen3-VL-4B-Instruct     # uv + torch + 依赖 + 权重
-python scripts/run_qwen_evidence.py --dataset data/dataset --out results/qwen_B --limit 4
-python scripts/run_qwen_sft.py --train data/sft.jsonl --out results/sft \
-       --model Qwen/Qwen3-VL-4B-Instruct --steps 50
-```
-
-模型只在本机/自有服务器加载（`providers/qwen.py`），**不上传房源照片**，不静默回退到远端 API。
+lf2 已跑通固定版本的 Qwen3-VL-4B-Instruct，完成单图和 B 线零样本实测。 [部署与复跑](deploy/README.md) · [P1 结果](REVIEW/P1_pipeline/INDEX.md)
 
 ## 目录
 
@@ -49,7 +42,7 @@ python scripts/run_qwen_sft.py --train data/sft.jsonl --out results/sft \
 | `geofactor/benchmark/` | 每轴指标、bootstrap CI、risk-coverage、基线 |
 | `geofactor/calibrate.py` | split-conformal 区间与弃权 |
 | `geofactor/providers/` | Qwen-VL、平面图读数、SAM/LSD 契约 |
-| `tests/` | 23 个 CPU 单测（含 Qwen JSON 契约） |
+| `tests/` | 27 个 CPU 单测（含 Qwen JSON 契约） |
 | `docs/` | 研究计划、文献、数据协议、代码接口、实验矩阵、交接 |
 | `REVIEW/` | 每个任务的 INDEX、manifest、日志 |
 
@@ -58,7 +51,7 @@ python scripts/run_qwen_sft.py --train data/sft.jsonl --out results/sft \
 - 合成数据上的 P1 未超过"深度初值/类别先验"，**不构成论文成绩**；深度轴（width）在单侧观测下不可辨识。
 - 未在真实房源照片上报告精度（无独立尺量真值）；不复制业务照片，不上传第三方。
 - 未使用任何 GT 进入推理；`gt` 仅出现在评测字段。
-- 正式训练/大规模 GPU 运行需显式授权；本仓库只保证小规模 smoke（1 batch 前后向、2–50 步 LoRA）。
+- 已验证 GPU 零样本推理。LoRA 和正式训练仍待执行。
 
 ## 引用
 
