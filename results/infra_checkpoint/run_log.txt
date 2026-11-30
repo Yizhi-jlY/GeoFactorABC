@@ -1,0 +1,22 @@
+### stage1 (simulated interruption)
+checkpoint: dir=results\infra_checkpoint\ckpt fingerprint=1d13b42c368d resumed=0 corrupt_lines=0
+checkpoint stop-after=2 reached: exiting before summary (simulated interruption)
+stage1_exit=2
+### stage2 (resume)
+checkpoint: dir=results\infra_checkpoint\ckpt fingerprint=1d13b42c368d resumed=2 corrupt_lines=0
+category_prior {'mape': 12.4, 'mape_length': 16.4, 'mape_width': 5.91, 'mape_height': 14.88, 'within10': 44.44, 'mape_ident': None, 'abstain_rate': None}
+depth_box {'mape': 20.53, 'mape_length': 10.89, 'mape_width': 35.1, 'mape_height': 15.59, 'within10': 44.44, 'mape_ident': None, 'abstain_rate': None}
+checkpoint final: items=4 appended_this_run=2 corrupt_lines=0
+| method | MAPE all | length | width | height | within10 | MAPE ident. | abstain | n |
+|---|---|---|---|---|---|---|---|---|
+| category_prior | 12.40 | 16.40 | 5.91 | 14.88 | 44.44 | - | - | 2 |
+| depth_box | 20.53 | 10.89 | 35.10 | 15.59 | 44.44 | - | - | 2 |
+stage2_exit=0
+### stage3 (no-checkpoint control)
+category_prior {'mape': 12.4, 'mape_length': 16.4, 'mape_width': 5.91, 'mape_height': 14.88, 'within10': 44.44, 'mape_ident': None, 'abstain_rate': None}
+depth_box {'mape': 20.53, 'mape_length': 10.89, 'mape_width': 35.1, 'mape_height': 15.59, 'within10': 44.44, 'mape_ident': None, 'abstain_rate': None}
+| method | MAPE all | length | width | height | within10 | MAPE ident. | abstain | n |
+|---|---|---|---|---|---|---|---|---|
+| category_prior | 12.40 | 16.40 | 5.91 | 14.88 | 44.44 | - | - | 2 |
+| depth_box | 20.53 | 10.89 | 35.10 | 15.59 | 44.44 | - | - | 2 |
+stage3_exit=0

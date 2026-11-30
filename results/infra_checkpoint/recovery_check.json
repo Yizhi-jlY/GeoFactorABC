@@ -1,0 +1,34 @@
+{
+  "protocol": "two-stage interruption + resume vs one-shot control (same spec, same fingerprint)",
+  "stage1_exit_code": 2,
+  "stage1_items": 2,
+  "stage2_resumed": 2,
+  "stage2_appended_this_run": 2,
+  "final_items": 4,
+  "fingerprint": "1d13b42c368d",
+  "log_lines": 4,
+  "log_keys": [
+    "category_prior|test|1200",
+    "category_prior|test|1201",
+    "depth_box|test|1200",
+    "depth_box|test|1201"
+  ],
+  "rows_equal_excluding_elapsed": true,
+  "methods": [
+    "category_prior",
+    "depth_box"
+  ],
+  "n_rows_per_method": {
+    "category_prior": 2,
+    "depth_box": 2
+  },
+  "resumed_summary_mape": {
+    "category_prior": 0.12396414127781383,
+    "depth_box": 0.2052627511572958
+  },
+  "control_summary_mape": {
+    "category_prior": 0.12396414127781383,
+    "depth_box": 0.2052627511572958
+  },
+  "note": "Infrastructure verification only. Not an experiment result; no new method claim."
+}

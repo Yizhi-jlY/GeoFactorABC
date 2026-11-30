@@ -1,0 +1,333 @@
+{
+  "probed_at_utc": "2026-11-30T15:24:58+00:00",
+  "source": "Hugging Face Hub REST API /api/{datasets,models}/<id>?blobs=true (read-only)",
+  "base": "https://huggingface.co",
+  "note": "Registry probe only. No weights/data downloaded; no evaluation or training run.",
+  "records": [
+    {
+      "kind": "dataset",
+      "requested_id": "nyu-visionx/CV-Bench",
+      "url": "https://huggingface.co/api/datasets/nyu-visionx/CV-Bench?blobs=true",
+      "http_status": 200,
+      "canonical_id": "nyu-visionx/CV-Bench",
+      "gated": false,
+      "private": false,
+      "sha": "bc284db50d036958861cb60cdd7b77612052ce0d",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 7,
+      "total_bytes": 406708749,
+      "total_gib": 0.379,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "build_img.py",
+        "test_2d.jsonl",
+        "test_2d.parquet",
+        "test_3d.jsonl",
+        "test_3d.parquet"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "nyu-visionx/VSI-Bench",
+      "url": "https://huggingface.co/api/datasets/nyu-visionx/VSI-Bench?blobs=true",
+      "http_status": 200,
+      "canonical_id": "nyu-visionx/VSI-Bench",
+      "gated": false,
+      "private": false,
+      "sha": "3a6a1cf9ac54c403509b15260897cc6ddc41b408",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 10,
+      "total_bytes": 5730287793,
+      "total_gib": 5.337,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "arkitscenes.zip",
+        "create_pq.py",
+        "pruned_ids.txt",
+        "scannet.zip",
+        "scannetpp.zip",
+        "test.jsonl"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "MLL-Lab/MindCube",
+      "url": "https://huggingface.co/api/datasets/MLL-Lab/MindCube?blobs=true",
+      "http_status": 200,
+      "canonical_id": "MLL-Lab/MindCube",
+      "gated": false,
+      "private": false,
+      "sha": "9c941b46a6bd65b6914669ef7a579948fc9c8467",
+      "license_tags": [
+        "license:mit"
+      ],
+      "card_license": {
+        "license": "mit"
+      },
+      "n_files": 3,
+      "total_bytes": 643966625,
+      "total_gib": 0.6,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data.zip"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "3dlg-hcvc/ReVSI",
+      "url": "https://huggingface.co/api/datasets/3dlg-hcvc/ReVSI?blobs=true",
+      "http_status": 200,
+      "canonical_id": "3dlg-hcvc/ReVSI",
+      "gated": false,
+      "private": false,
+      "sha": "345a811321e2c9ec2b91a2e8df13e3a124584fa8",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 12,
+      "total_bytes": 4873342828,
+      "total_gib": 4.539,
+      "sample_files": [
+        ".gitattributes",
+        "16_frame/test-00000-of-00001.parquet",
+        "32_frame/test-00000-of-00001.parquet",
+        "64_frame/test-00000-of-00001.parquet",
+        "README.md",
+        "all_frame/test-00000-of-00001.parquet",
+        "metadata/3d_annotation.json",
+        "metadata/obj_visibility.json"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "haoningwu/SpatialScore",
+      "url": "https://huggingface.co/api/datasets/haoningwu/SpatialScore?blobs=true",
+      "http_status": 200,
+      "canonical_id": "haoningwu/SpatialScore",
+      "gated": false,
+      "private": false,
+      "sha": "621c29bc4934e81f6506f9868d5137fdd98a8921",
+      "license_tags": [],
+      "card_license": {},
+      "n_files": 6,
+      "total_bytes": 15811960426,
+      "total_gib": 14.726,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "SpatialScore_benchmark.ndjson",
+        "SpatialScore_benchmark.zip",
+        "assets/SpatialScore.png",
+        "assets/dataset.png"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "haoningwu/SpatialCorpus",
+      "url": "https://huggingface.co/api/datasets/haoningwu/SpatialCorpus?blobs=true",
+      "http_status": 200,
+      "canonical_id": "haoningwu/SpatialCorpus",
+      "gated": false,
+      "private": false,
+      "sha": "5f16be632d16a6fb9fcdcff42b6a6b27af9ad14c",
+      "license_tags": [],
+      "card_license": {},
+      "n_files": 3,
+      "total_bytes": 73637081166,
+      "total_gib": 68.58,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "SpatialCorpus.zip"
+      ]
+    },
+    {
+      "kind": "dataset",
+      "requested_id": "PointArena/pointarena-data",
+      "url": "https://huggingface.co/api/datasets/PointArena/pointarena-data?blobs=true",
+      "http_status": 200,
+      "canonical_id": "PointArena/pointarena-data",
+      "gated": false,
+      "private": false,
+      "sha": "77ec5dca697b25025e655e2ec34fd2207856924c",
+      "license_tags": [],
+      "card_license": {},
+      "n_files": 6,
+      "total_bytes": 1240120943,
+      "total_gib": 1.155,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "data.json",
+        "pixmo_metadata.csv",
+        "selected_images.zip",
+        "selected_masks.zip"
+      ]
+    },
+    {
+      "kind": "model",
+      "requested_id": "Qwen/Qwen-Image-2.1",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen-Image-2.1?blobs=true",
+      "http_status": 200,
+      "canonical_id": "Qwen/Qwen-Image-2.1",
+      "gated": false,
+      "private": false,
+      "sha": "d26bb61231c349cf6b7896fa83353113880e1ba3",
+      "license_tags": [
+        "license:other"
+      ],
+      "card_license": {
+        "license": "other",
+        "license_name": "qwen-research",
+        "license_link": "LICENSE"
+      },
+      "n_files": 28,
+      "total_bytes": 33134949561,
+      "total_gib": 30.859,
+      "sample_files": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "assets/qr.png",
+        "model_index.json",
+        "processor/added_tokens.json",
+        "processor/chat_template.jinja",
+        "processor/merges.txt"
+      ]
+    },
+    {
+      "kind": "model",
+      "requested_id": "Qwen/Qwen-Image-2.1-Turbo",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen-Image-2.1-Turbo?blobs=true",
+      "http_status": 200,
+      "canonical_id": "Qwen/Qwen-Image-2.1-Turbo",
+      "gated": false,
+      "private": false,
+      "sha": "fc13ba1986fcb905854dc8de2f52eee395f49b5b",
+      "license_tags": [
+        "license:other"
+      ],
+      "card_license": {
+        "license": "other",
+        "license_name": "qwen-research",
+        "license_link": "LICENSE"
+      },
+      "n_files": 32,
+      "total_bytes": 32493327348,
+      "total_gib": 30.262,
+      "sample_files": [
+        ".gitattributes",
+        "LICENSE",
+        "README.md",
+        "assets/edit-preview.png",
+        "assets/t2i-preview.png",
+        "assets/turbo-ballet.png",
+        "assets/turbo-boat-input.png",
+        "assets/turbo-composition-input-grid.png"
+      ]
+    },
+    {
+      "kind": "model",
+      "requested_id": "Qwen/Qwen-Image-Edit-2511",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen-Image-Edit-2511?blobs=true",
+      "http_status": 200,
+      "canonical_id": "Qwen/Qwen-Image-Edit-2511",
+      "gated": false,
+      "private": false,
+      "sha": "6f3ccc0b56e431dc6a0c2b2039706d7d26f22cb9",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 35,
+      "total_bytes": 57720463453,
+      "total_gib": 53.756,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "model_index.json",
+        "processor/added_tokens.json",
+        "processor/chat_template.jinja",
+        "processor/merges.txt",
+        "processor/preprocessor_config.json",
+        "processor/special_tokens_map.json"
+      ]
+    },
+    {
+      "kind": "model",
+      "requested_id": "Qwen/Qwen-Image-2512",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen-Image-2512?blobs=true",
+      "http_status": 200,
+      "canonical_id": "Qwen/Qwen-Image-2512",
+      "gated": false,
+      "private": false,
+      "sha": "25468b98e3276ca6700de15c6628e51b7de54a26",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 30,
+      "total_bytes": 57704595735,
+      "total_gib": 53.742,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "model_index.json",
+        "scheduler/scheduler_config.json",
+        "text_encoder/config.json",
+        "text_encoder/generation_config.json",
+        "text_encoder/model-00001-of-00004.safetensors",
+        "text_encoder/model-00002-of-00004.safetensors"
+      ]
+    },
+    {
+      "kind": "model",
+      "requested_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct?blobs=true",
+      "http_status": 200,
+      "canonical_id": "Qwen/Qwen3-VL-4B-Instruct",
+      "gated": false,
+      "private": false,
+      "sha": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+      "license_tags": [
+        "license:apache-2.0"
+      ],
+      "card_license": {
+        "license": "apache-2.0"
+      },
+      "n_files": 14,
+      "total_bytes": 8887292732,
+      "total_gib": 8.277,
+      "sample_files": [
+        ".gitattributes",
+        "README.md",
+        "chat_template.json",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors"
+      ]
+    }
+  ]
+}

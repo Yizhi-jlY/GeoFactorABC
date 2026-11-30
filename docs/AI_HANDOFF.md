@@ -107,3 +107,61 @@ python scripts/run_calibration.py --calibration <val/summary.json> --evaluation 
 python scripts/run_multistart.py --dataset <ds> --out <out>
 python scripts/run_cvbench_eval.py --data-root /tmp/data/CV-Bench --out <out> --mock
 ```
+
+---
+
+# 第四轮接续（2026-11-30 23:40，压缩恢复后继续）
+
+## 本轮完成（均有可复查证据，不重跑第三轮任务）
+
+1. **状态纠正**：`TASKS.md`「本轮提交待推送」→ 已推送（ABC `8cd61c0` / ABCD
+   `58717b4`，本地与 `origin/main` 一致）；`BASELINE_REGISTRY.md` §3「多起点待运行」
+   → 已运行（负结果）；§5「CV-Bench 全量解包仍在后台」→ 实测 `lf2:/tmp/data/CV-Bench/img`
+   **2638 张已全量落盘**。两仓共享文件经 `sync_shared.py --check` 逐字节一致。
+2. **只读注册表探测**：新增 `deploy/probe_hf_registry.py`，只调用 HF Hub REST API
+   （不下载、不运行模型）；证据 `results/registry_probe/hf_probe.json`，12/12 HTTP 200。
+   体积实测：VSI-Bench 5.337 / MindCube 0.600 / ReVSI 4.539 / SpatialScore 14.726 /
+   SpatialCorpus 68.580 / PointArena 1.155 / CV-Bench 0.379 GiB。
+3. **官方入口与许可核实**：ReVSI = `3dlg-hcvc/ReVSI`（ICML 2026，代码
+   `3dlg-hcvc/revsi`）；SpatialScore = `haoningwu/SpatialScore`（CVPR 2026 Highlight，
+   arXiv 2505.17012）；PointArena = `PointArena/pointarena-data`（982 题、`[x,y]` + mask
+   命中、zero-shot）；RefCOCO 官方 `lichengunc/refer`（原 UNC 服务器已失效）。
+   **许可纠正**：`Qwen-Image-2.1` / `2.1-Turbo` = `qwen-research`（仅非商业研究/评估，
+   商用须单独申请，输出训练须标注 `Built with Qwen`），`Edit-2511` / `2512` =
+   **apache-2.0**。此前三者一并写 `other` 属登记错误。条款已读并登记，
+   不等于法务意见，未启动任何下载或生成式实验。
+4. **checkpoint 级恢复（补齐基础设施缺口）**：`geofactor/checkpoint.py`
+   （append-only `checkpoint.jsonl` + 原子 `checkpoint_state.json` + spec SHA-256 指纹
+   锁定 + 崩溃半行原子压缩重写）、`tests/test_checkpoint.py`（5 项）、
+   `scripts/run_benchmark.py --checkpoint-dir` / `--checkpoint-stop-after`（默认关闭，
+   既有行为不变）。单测曾暴露「半行与新追加行粘连」缺陷，已通过恢复时原子压缩修复。
+   三阶段演示 `results/infra_checkpoint/`：中断 exit 2（2 项）→ 恢复
+   （resumed 2 + appended 2 = 4 项）→ 与一次性对照 `rows_equal_excluding_elapsed: true`，
+   两方法 MAPE 逐位一致。**该演示只验证恢复正确性，不是新实验成绩。**
+5. **单测**：ABC 38 → **43 项**、ABCD 45 → **50 项**全通过；共享文件一致。
+
+## 未完成 / 阻塞（不得标为完成）
+
+- Level-M 真实数据：ARKitScenes 3DOD 条款同意、3D-FRONT/FUTURE、Structured3D 申请。
+- 其余约 185 GB 主干权重、SAM3/VGGT/MASt3R/MapAnything 等权重与运行。
+- LoRA/SFT/RL、真实照片评测；Qwen-Image 权重下载与生成式实验（许可已审阅，未启动）。
+- 近 12 篇空间推理论文原文未打开、官方实现未核实（L0 未开始）；本轮只核实了
+  ReVSI / SpatialScore / PointArena / RefCOCO 的入口。
+- **S6 正式实验与论文：未开始。** 门禁引文不变：
+  `S6 正式实验与论文 未开始。前置：S2 数据授权、S3 权重、S5 机制验证。
+  不得生成排行榜或论文结论。`
+
+## 需用户决策（Agent 不代办）
+
+数据授权、是否启动 185 GB 权重队列与 GPU 正式实验、C 线 guard 协议变化确认、
+是否启动训练预算。自动后台通知一律不视为用户确认。
+
+## 新增验证命令
+
+```bash
+python -m unittest discover -s tests -v
+python deploy/probe_hf_registry.py --out results/registry_probe/hf_probe.json
+python scripts/run_benchmark.py --dataset <ds> --config configs/p1_cover.json \
+  --methods <m> --split test --out <out> --checkpoint-dir <ckpt>
+python -c "import json;print(json.load(open('results/infra_checkpoint/recovery_check.json'))['rows_equal_excluding_elapsed'])"
+```
