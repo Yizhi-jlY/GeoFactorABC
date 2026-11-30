@@ -1,0 +1,171 @@
+{
+  "config": {
+    "seed": 42,
+    "max_nfev": 160,
+    "huber": 2.0,
+    "budget": 18,
+    "ridge": 0.0001,
+    "rank_tol": 1e-06,
+    "accept_eps": 1e-05,
+    "max_feedback_rounds": 4,
+    "confidence_floor": 0.05,
+    "camera_prior_sigma_m": 0.12,
+    "camera_prior_sigma_rad": 0.08,
+    "pixel_sigma": 2.0,
+    "plan_sigma_m": 0.035,
+    "max_attempts_per_round": 16,
+    "n_objects": 3
+  },
+  "splits": {
+    "train": [
+      {
+        "seed": 1000,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1000",
+        "objects": 3,
+        "factors": 30
+      },
+      {
+        "seed": 1001,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1001",
+        "objects": 3,
+        "factors": 26
+      },
+      {
+        "seed": 1002,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1002",
+        "objects": 3,
+        "factors": 24
+      },
+      {
+        "seed": 1003,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1003",
+        "objects": 3,
+        "factors": 30
+      },
+      {
+        "seed": 1004,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1004",
+        "objects": 3,
+        "factors": 30
+      },
+      {
+        "seed": 1005,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1005",
+        "objects": 3,
+        "factors": 32
+      },
+      {
+        "seed": 1006,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1006",
+        "objects": 3,
+        "factors": 22
+      },
+      {
+        "seed": 1007,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1007",
+        "objects": 3,
+        "factors": 34
+      },
+      {
+        "seed": 1008,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1008",
+        "objects": 3,
+        "factors": 26
+      },
+      {
+        "seed": 1009,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\train\\s1009",
+        "objects": 3,
+        "factors": 26
+      }
+    ],
+    "val": [
+      {
+        "seed": 1100,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1100",
+        "objects": 3,
+        "factors": 30
+      },
+      {
+        "seed": 1101,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1101",
+        "objects": 3,
+        "factors": 30
+      },
+      {
+        "seed": 1102,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1102",
+        "objects": 3,
+        "factors": 26
+      },
+      {
+        "seed": 1103,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1103",
+        "objects": 3,
+        "factors": 35
+      },
+      {
+        "seed": 1104,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1104",
+        "objects": 3,
+        "factors": 26
+      },
+      {
+        "seed": 1105,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\val\\s1105",
+        "objects": 3,
+        "factors": 24
+      }
+    ],
+    "test": [
+      {
+        "seed": 1200,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1200",
+        "objects": 3,
+        "factors": 26
+      },
+      {
+        "seed": 1201,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1201",
+        "objects": 3,
+        "factors": 28
+      },
+      {
+        "seed": 1202,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1202",
+        "objects": 3,
+        "factors": 28
+      },
+      {
+        "seed": 1203,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1203",
+        "objects": 3,
+        "factors": 32
+      },
+      {
+        "seed": 1204,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1204",
+        "objects": 3,
+        "factors": 34
+      },
+      {
+        "seed": 1205,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1205",
+        "objects": 3,
+        "factors": 24
+      },
+      {
+        "seed": 1206,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1206",
+        "objects": 3,
+        "factors": 32
+      },
+      {
+        "seed": 1207,
+        "dir": "C:\\Users\\JLY\\Desktop\\\u623f\u5c4b\\_ds_abc\\test\\s1207",
+        "objects": 3,
+        "factors": 32
+      }
+    ]
+  }
+}
