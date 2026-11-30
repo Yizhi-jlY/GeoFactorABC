@@ -1,0 +1,3355 @@
+{
+  "protocol": "split-conformal on per-axis absolute relative error",
+  "calibration": "C:/Users/JLY/Desktop/\u623f\u5c4b/_bench_calib/summary.json",
+  "evaluation": "C:/Users/JLY/Desktop/\u623f\u5c4b/_bench_cover_v2/summary.json",
+  "alpha": 0.1,
+  "results": {
+    "A": {
+      "method": "A",
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "n_calib_axes": 54,
+      "n_eval_axes": 72,
+      "per_axis_scales": [
+        0.3327329521431315,
+        0.7545712755482982,
+        0.5294213217618841
+      ],
+      "n_intervals": 56,
+      "empirical_coverage": 0.9464285714285714,
+      "coverage_gap": 0.046428571428571375,
+      "abstention_rate": 0.2222222222222222,
+      "selective_mape_identifiable": 0.14668169527601502,
+      "mape_abstained": 0.15779390521450412,
+      "mape_all": 0.14915107526234592,
+      "n_covered": 53,
+      "rows": [
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.1760491613155499,
+          "identifiable": true,
+          "interval": [
+            0.6960298410874045,
+            1.3901808996435112
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.1766841987272276,
+          "identifiable": true,
+          "interval": [
+            0.1535452528511411,
+            1.0976958412316131
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.09432394857843406,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.04394686863929397,
+          "identifiable": true,
+          "interval": [
+            1.5872516613715753,
+            3.1702188790050783
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.0795249887470981,
+          "identifiable": true,
+          "interval": [
+            0.20878788792929281,
+            1.492625737519267
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.3386845584685745,
+          "identifiable": true,
+          "interval": [
+            0.562433458921465,
+            1.8279572873284953
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.008547876850716691,
+          "identifiable": true,
+          "interval": [
+            0.7740290976271388,
+            1.5459688705421846
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.7589156447430964,
+          "identifiable": true,
+          "interval": [
+            0.02166313226491368,
+            0.1548698494658111
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.16083873677803565,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.032339299683510375,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.3687019339761363,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.10576826127364809,
+          "identifiable": true,
+          "interval": [
+            0.3696137314044542,
+            1.20127652987265
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.2933168061518903,
+          "identifiable": true,
+          "interval": [
+            0.48238297642566597,
+            0.9634638639809925
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.10312684984576058,
+          "identifiable": true,
+          "interval": [
+            0.1511532013410921,
+            1.080595052077694
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.056282689054014665,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.17445186681152325,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.2104375006367982,
+          "identifiable": true,
+          "interval": [
+            0.08560001170934077,
+            0.611954945645996
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.3690908270876518,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.042298864614824905,
+          "identifiable": true,
+          "interval": [
+            0.7875249915244944,
+            1.572924229080272
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.3091698883758625,
+          "identifiable": true,
+          "interval": [
+            0.08160656232002797,
+            0.5834057544113611
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.22756756920816104,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.11145531268211326,
+          "identifiable": true,
+          "interval": [
+            1.1568941896280647,
+            2.310665592752267
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04698808894954417,
+          "identifiable": true,
+          "interval": [
+            0.31827269857893714,
+            2.275333239682543
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.07020804318562285,
+          "identifiable": true,
+          "interval": [
+            0.27448014928529124,
+            0.8920841766334553
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.07991824148209697,
+          "identifiable": true,
+          "interval": [
+            0.5746147867772344,
+            1.147678524792054
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.05343709819306929,
+          "identifiable": true,
+          "interval": [
+            0.19396677170494112,
+            1.38666949765001
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.15111864826853139,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.17547635761291966,
+          "identifiable": true,
+          "interval": [
+            0.7465883450602038,
+            1.4911614358051926
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.29479771913234437,
+          "identifiable": true,
+          "interval": [
+            0.09393674930479864,
+            0.6715543277046861
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03435603614557473,
+          "identifiable": true,
+          "interval": [
+            0.8063284484575601,
+            2.6206370548521862
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.20449362112552263,
+          "identifiable": true,
+          "interval": [
+            0.4662849734380318,
+            0.9313113110949692
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.002741541555552219,
+          "identifiable": true,
+          "interval": [
+            0.144839350474257,
+            1.0354572981583288
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.07165702592121813,
+          "identifiable": true,
+          "interval": [
+            0.7526158702425522,
+            2.446066539510503
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.13256592834841802,
+          "identifiable": true,
+          "interval": [
+            1.31568874147414,
+            2.627826064778845
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.11947853950495849,
+          "identifiable": true,
+          "interval": [
+            0.37369785991353294,
+            2.671568017162509
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.013336229383158777,
+          "identifiable": true,
+          "interval": [
+            0.2781767801172508,
+            0.904098545908003
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.41732798380583563,
+          "identifiable": true,
+          "interval": [
+            0.6227227599302882,
+            1.2437646139939964
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.06566001502750324,
+          "identifiable": true,
+          "interval": [
+            0.16997147810654753,
+            1.2151270142257662
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.038314572788742604,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.04474966946855771,
+          "identifiable": true,
+          "interval": [
+            1.1604482745013303,
+            2.317764169012743
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 1.075235236333761,
+          "identifiable": true,
+          "interval": [
+            0.4671768648340803,
+            3.339849927793989
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.04146898352268589,
+          "identifiable": true,
+          "interval": [
+            0.42597392375734755,
+            1.3844520196884025
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.14953401725995139,
+          "identifiable": true,
+          "interval": [
+            0.6028079380959057,
+            1.2039887260942626
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.0026556341898870814,
+          "identifiable": true,
+          "interval": [
+            0.11640602500014467,
+            0.8321873009049683
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.09873200979132962,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.37126019318840203,
+          "identifiable": true,
+          "interval": [
+            1.1287817689296236,
+            2.2545166347756105
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.24928113876373492,
+          "identifiable": true,
+          "interval": [
+            0.13463657349436375,
+            0.9625175904703276
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.09331798862568103,
+          "identifiable": true,
+          "interval": [
+            0.8464078760797321,
+            2.750898654036552
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.08526164302473457,
+          "identifiable": true,
+          "interval": [
+            1.128231830758343,
+            2.253418242872607
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.01604036435190544,
+          "identifiable": true,
+          "interval": [
+            0.3369621933565605,
+            2.4089445387046386
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.13857376150756823,
+          "identifiable": true,
+          "interval": [
+            0.28045847084352177,
+            0.9115142377100429
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.3301898285887095,
+          "identifiable": true,
+          "interval": [
+            0.8639016860172491,
+            1.7254714556414996
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.06432221297791808,
+          "identifiable": true,
+          "interval": [
+            0.1699905168543859,
+            1.2152631223368044
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.0026190460944498927,
+          "identifiable": true,
+          "interval": [
+            0.3582531255300099,
+            1.164353580202337
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.036717407580591235,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.08919423288141677,
+          "identifiable": true,
+          "interval": [
+            0.23489895869499833,
+            1.679293923330303
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03396773343587889,
+          "identifiable": true,
+          "interval": [
+            0.3741988588533475,
+            1.216178589841854
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.2664833629384063,
+          "identifiable": true,
+          "interval": [
+            0.8850000006239895,
+            1.7676111345023044
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.07829124217963458,
+          "identifiable": true,
+          "interval": [
+            0.35622742070051616,
+            2.5466717529503544
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.35055581624441934,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.06290215033329827,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.17250736929660865,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.13025763795107764,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.003364972060380193,
+          "identifiable": true,
+          "interval": [
+            0.8718563238955086,
+            1.7413592595676366
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.1836503113598901,
+          "identifiable": true,
+          "interval": [
+            0.17742978612692278,
+            1.2684464985117923
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.08834959618102767,
+          "identifiable": true,
+          "interval": [
+            0.37433737754971824,
+            1.21662878756115
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.06918934608503774,
+          "identifiable": true,
+          "interval": [
+            0.5374571570826648,
+            1.073463564415189
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.12250465455653786,
+          "identifiable": true,
+          "interval": [
+            0.13410150338301147,
+            0.9586923713567926
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.02146124610905341,
+          "identifiable": true,
+          "interval": [
+            0.43865734337550605,
+            1.4256742282030197
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.008455300670851297,
+          "identifiable": true,
+          "interval": [
+            1.3884225634378664,
+            2.77309737943121
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.010891625628140875,
+          "identifiable": true,
+          "interval": [
+            0.37242319724990963,
+            2.662455446901616
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.03349234302684409,
+          "identifiable": true,
+          "interval": [
+            0.2893224963457503,
+            0.940323085681029
+          ],
+          "covered": true
+        }
+      ]
+    },
+    "B": {
+      "method": "B",
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "n_calib_axes": 54,
+      "n_eval_axes": 72,
+      "per_axis_scales": [
+        0.3327329519451386,
+        0.7545712755196611,
+        0.5273035897421404
+      ],
+      "n_intervals": 55,
+      "empirical_coverage": 0.9454545454545454,
+      "coverage_gap": 0.045454545454545414,
+      "abstention_rate": 0.23611111111111116,
+      "selective_mape_identifiable": 0.14674129933200264,
+      "mape_abstained": 0.14784290501088088,
+      "mape_all": 0.14700140067284892,
+      "n_covered": 52,
+      "rows": [
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.17604813705960737,
+          "identifiable": true,
+          "interval": [
+            0.6960307065308705,
+            1.3901826275753393
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.1546839331302501,
+          "identifiable": true,
+          "interval": [
+            0.15067444322622492,
+            1.077172407587648
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.0939626034157687,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.038209546678574104,
+          "identifiable": true,
+          "interval": [
+            1.578528446044652,
+            3.152795993386885
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.10061927002832637,
+          "identifiable": true,
+          "interval": [
+            0.2128676734912914,
+            1.5217921463159378
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.3397719618566118,
+          "identifiable": true,
+          "interval": [
+            0.5654234788934903,
+            1.8269089637626637
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.009164105539043187,
+          "identifiable": true,
+          "interval": [
+            0.7735480066124004,
+            1.545007986426239
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.7584383846618495,
+          "identifiable": true,
+          "interval": [
+            0.02170601745696353,
+            0.15517643591456415
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.16202940353060757,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.028050859594849577,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.36759993313497047,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.1059660587666009,
+          "identifiable": true,
+          "interval": [
+            0.37134350697033486,
+            1.1998277518414848
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.23908037763722756,
+          "identifiable": true,
+          "interval": [
+            0.462153803251855,
+            0.9230601215150626
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04734840593472405,
+          "identifiable": true,
+          "interval": [
+            0.16055373962047928,
+            1.1477995508138774
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.048843850444676006,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.17107869104931295,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.21041333794062841,
+          "identifiable": true,
+          "interval": [
+            0.08560263130558945,
+            0.6119736730723198
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.364256900467058,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.04111633580830758,
+          "identifiable": true,
+          "interval": [
+            0.7866315138698007,
+            1.5711396848216272
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.3194006032209387,
+          "identifiable": true,
+          "interval": [
+            0.08039802573765516,
+            0.5747659197857286
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.21748857746859898,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.09285132898340617,
+          "identifiable": true,
+          "interval": [
+            1.1375296321652175,
+            2.271988747263859
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04598766004080403,
+          "identifiable": true,
+          "interval": [
+            0.3179685793888172,
+            2.2731590896488743
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.0697192437036242,
+          "identifiable": true,
+          "interval": [
+            0.2755894562444713,
+            0.8904420610845267
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.07802415413107146,
+          "identifiable": true,
+          "interval": [
+            0.5736069600976433,
+            1.1456655913336165
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.051196482688680246,
+          "identifiable": true,
+          "interval": [
+            0.1944259117965953,
+            1.3899518924581027
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.1546419473722388,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.1755273990538026,
+          "identifiable": true,
+          "interval": [
+            0.7465421283597061,
+            1.4910691264922697
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.2945929916958745,
+          "identifiable": true,
+          "interval": [
+            0.09396402011507395,
+            0.6717492867851649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03422078866625271,
+          "identifiable": true,
+          "interval": [
+            0.8098512395991083,
+            2.616666169988699
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.20500464070826632,
+          "identifiable": true,
+          "interval": [
+            0.46648280007248444,
+            0.9317064299586412
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.0035380081426977447,
+          "identifiable": true,
+          "interval": [
+            0.14472367365513408,
+            1.034630323816566
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.07167950784143842,
+          "identifiable": true,
+          "interval": [
+            0.7560187062435278,
+            2.442730807555884
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.13341315479967522,
+          "identifiable": true,
+          "interval": [
+            1.3166729550355543,
+            2.629791834058301
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.11977370481790522,
+          "identifiable": true,
+          "interval": [
+            0.37357259027237544,
+            2.6706724634666545
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.008144638395034966,
+          "identifiable": true,
+          "interval": [
+            0.2808989386315235,
+            0.907597240039649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.4102894482668685,
+          "identifiable": true,
+          "interval": [
+            0.6196302816428446,
+            1.2375880043466045
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.06101883914409724,
+          "identifiable": true,
+          "interval": [
+            0.17081578270269585,
+            1.2211629521774567
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03821425547777268,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.042892138480887486,
+          "identifiable": true,
+          "interval": [
+            1.1627048232719934,
+            2.3222711744529776
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 1.064342041451562,
+          "identifiable": true,
+          "interval": [
+            0.4647245893370848,
+            3.3223185965905144
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.04117092487368435,
+          "identifiable": true,
+          "interval": [
+            0.42776846388601747,
+            1.3821393526453856
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.14885982930196245,
+          "identifiable": true,
+          "interval": [
+            0.6024543986257815,
+            1.2032826009218083
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.0033796144913215017,
+          "identifiable": true,
+          "interval": [
+            0.11649007747022815,
+            0.8327881923564161
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.09786366180812323,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.372915934302209,
+          "identifiable": true,
+          "interval": [
+            1.1301447275077647,
+            2.257238871913876
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.24899213772588638,
+          "identifiable": true,
+          "interval": [
+            0.1346884039774906,
+            0.9628881267458346
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.09371628933551858,
+          "identifiable": true,
+          "interval": [
+            0.8498434457942758,
+            2.7458828062019243
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.08909262797571908,
+          "identifiable": true,
+          "interval": [
+            1.1322145012574196,
+            2.261372832503234
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.018676567228035804,
+          "identifiable": true,
+          "interval": [
+            0.3360594117459047,
+            2.402490547778708
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.1389966450785246,
+          "identifiable": true,
+          "interval": [
+            0.2815823104976006,
+            0.9098052456041908
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.33094365201082426,
+          "identifiable": true,
+          "interval": [
+            0.8629294267390017,
+            1.7235295607219023
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.06191180350219679,
+          "identifiable": true,
+          "interval": [
+            0.17042843124852736,
+            1.2183937745416529
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.003138173553209924,
+          "identifiable": true,
+          "interval": [
+            0.36005169000639986,
+            1.1633433779188624
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.03075267712286038,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.08911783443983023,
+          "identifiable": true,
+          "interval": [
+            0.23488248240088863,
+            1.6791761339914633
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.029782143490454282,
+          "identifiable": true,
+          "interval": [
+            0.3743612494828872,
+            1.2095782150824146
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.26557608758360585,
+          "identifiable": true,
+          "interval": [
+            0.886094643665271,
+            1.7697974650438584
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.07945993295137967,
+          "identifiable": true,
+          "interval": [
+            0.3566135128134798,
+            2.549431927210374
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.354127229172496,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.06296069207597356,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.17261087453861393,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.13039386787521878,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.00321780180295703,
+          "identifiable": true,
+          "interval": [
+            0.8717284431505503,
+            1.7411038424889418
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.18428945671290986,
+          "identifiable": true,
+          "interval": [
+            0.1775255943624465,
+            1.2691314319357765
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.08879664428446377,
+          "identifiable": true,
+          "interval": [
+            0.376176451519381,
+            1.2154432153791843
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.069227394636416,
+          "identifiable": true,
+          "interval": [
+            0.5374762833832077,
+            1.0735017649109362
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.12242002777967151,
+          "identifiable": true,
+          "interval": [
+            0.1340913933488166,
+            0.9586200945402755
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.021461260177087858,
+          "identifiable": true,
+          "interval": [
+            0.4406314267763602,
+            1.423700170478598
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.027304588575075596,
+          "identifiable": true,
+          "interval": [
+            1.4143739140200653,
+            2.824930029260461
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.018453360635835688,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.03584746217256421,
+          "identifiable": true,
+          "interval": [
+            0.2912868005257552,
+            0.9411608940393714
+          ],
+          "covered": true
+        }
+      ]
+    },
+    "C": {
+      "method": "C",
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "n_calib_axes": 54,
+      "n_eval_axes": 72,
+      "per_axis_scales": [
+        1.366441049301161,
+        0.7545712755196611,
+        0.5273035897421404
+      ],
+      "n_intervals": 56,
+      "empirical_coverage": 0.9821428571428571,
+      "coverage_gap": 0.08214285714285707,
+      "abstention_rate": 0.2222222222222222,
+      "selective_mape_identifiable": 0.15193429111917053,
+      "mape_abstained": 0.15596114236727282,
+      "mape_all": 0.15282914695208216,
+      "n_covered": 55,
+      "rows": [
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.17604813705960737,
+          "identifiable": true,
+          "interval": [
+            -0.38223710160797647,
+            2.4684504357141863
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.1546839331302501,
+          "identifiable": true,
+          "interval": [
+            0.15067444322622492,
+            1.077172407587648
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.0939626034157687,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.038209546678574104,
+          "identifiable": true,
+          "interval": [
+            -0.8668757460847598,
+            5.598200185516297
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.10061927002832637,
+          "identifiable": true,
+          "interval": [
+            0.2128676734912914,
+            1.5217921463159378
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.3397719618566118,
+          "identifiable": true,
+          "interval": [
+            0.5654234788934903,
+            1.8269089637626637
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.009164105539043187,
+          "identifiable": true,
+          "interval": [
+            -0.4248070454762871,
+            2.7433630385149264
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.7584383846618495,
+          "identifiable": true,
+          "interval": [
+            0.02170601745696353,
+            0.15517643591456415
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.16202940353060757,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.028050859594849577,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.36759993313497047,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.1059660587666009,
+          "identifiable": true,
+          "interval": [
+            0.37134350697033486,
+            1.1998277518414848
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.23908037763722756,
+          "identifiable": true,
+          "interval": [
+            -0.25379962204908435,
+            1.6390135468160019
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04734840593472405,
+          "identifiable": true,
+          "interval": [
+            0.16055373962047928,
+            1.1477995508138774
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.048843850444676006,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.17107869104931295,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.21041333794062841,
+          "identifiable": true,
+          "interval": [
+            0.08560263130558945,
+            0.6119736730723198
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.364256900467058,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.04186394451055611,
+          "identifiable": true,
+          "interval": [
+            -0.4323022825117516,
+            2.791766558341081
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.31714877614171305,
+          "identifiable": true,
+          "interval": [
+            0.08066403016306181,
+            0.5766675868581865
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.21761788442889318,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.09281850254670555,
+          "identifiable": true,
+          "interval": [
+            -0.6246749820950294,
+            4.034090948381262
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04594543066689792,
+          "identifiable": true,
+          "interval": [
+            0.3179557421302697,
+            2.273067316018255
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.06971417218406593,
+          "identifiable": true,
+          "interval": [
+            0.27558814967985107,
+            0.890437839514844
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.07924309728807492,
+          "identifiable": true,
+          "interval": [
+            -0.31536220240434215,
+            2.0365787691932913
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.05142649259648003,
+          "identifiable": true,
+          "interval": [
+            0.19437877887051494,
+            1.3896149389152486
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.15501489373917005,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.1755273990538026,
+          "identifiable": true,
+          "interval": [
+            -0.4099763080780227,
+            2.6475875629299983
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.2945929916958745,
+          "identifiable": true,
+          "interval": [
+            0.09396402011507395,
+            0.6717492867851649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03422078866625271,
+          "identifiable": true,
+          "interval": [
+            0.8098512395991083,
+            2.616666169988699
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.20500464070826632,
+          "identifiable": true,
+          "interval": [
+            -0.25617696428709397,
+            1.6543661943182195
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.0035380081426977447,
+          "identifiable": true,
+          "interval": [
+            0.14472367365513408,
+            1.034630323816566
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.07167950784143842,
+          "identifiable": true,
+          "interval": [
+            0.7560187062435278,
+            2.442730807555884
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.13341315479967522,
+          "identifiable": true,
+          "interval": [
+            -0.7230733491728186,
+            4.669538138266674
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.11977370481790522,
+          "identifiable": true,
+          "interval": [
+            0.37357259027237544,
+            2.6706724634666545
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.008144638395034966,
+          "identifiable": true,
+          "interval": [
+            0.2808989386315235,
+            0.907597240039649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.4102894482668685,
+          "identifiable": true,
+          "interval": [
+            -0.34028050874963867,
+            2.197498794739088
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.06101883914409724,
+          "identifiable": true,
+          "interval": [
+            0.17081578270269585,
+            1.2211629521774567
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03821425547777268,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.042892138480887486,
+          "identifiable": true,
+          "interval": [
+            -0.6385191306978494,
+            4.12349512842282
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 1.064342041451562,
+          "identifiable": true,
+          "interval": [
+            0.4647245893370848,
+            3.3223185965905144
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.04117092487368435,
+          "identifiable": true,
+          "interval": [
+            0.42776846388601747,
+            1.3821393526453856
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.14885982930196245,
+          "identifiable": true,
+          "interval": [
+            -0.3308480804380744,
+            2.136585079985664
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.0033796144913215017,
+          "identifiable": true,
+          "interval": [
+            0.11649007747022815,
+            0.8327881923564161
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.09786366180812323,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.372915934302209,
+          "identifiable": true,
+          "interval": [
+            -0.6206382002788047,
+            4.008021799700446
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.24899213772588638,
+          "identifiable": true,
+          "interval": [
+            0.1346884039774906,
+            0.9628881267458346
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.09371628933551858,
+          "identifiable": true,
+          "interval": [
+            0.8498434457942758,
+            2.7458828062019243
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.08909262797571908,
+          "identifiable": true,
+          "interval": [
+            -0.6217748517391914,
+            4.015362185499845
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.018676567228035804,
+          "identifiable": true,
+          "interval": [
+            0.3360594117459047,
+            2.402490547778708
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.1389966450785246,
+          "identifiable": true,
+          "interval": [
+            0.2815823104976006,
+            0.9098052456041908
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.33094365201082426,
+          "identifiable": true,
+          "interval": [
+            -0.473892372669796,
+            3.0603513601307
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.06191180350219679,
+          "identifiable": true,
+          "interval": [
+            0.17042843124852736,
+            1.2183937745416529
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.003138173553209924,
+          "identifiable": true,
+          "interval": [
+            0.36005169000639986,
+            1.1633433779188624
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.03075267712286038,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.08911783443983023,
+          "identifiable": true,
+          "interval": [
+            0.23488248240088863,
+            1.6791761339914633
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.029782143490454282,
+          "identifiable": true,
+          "interval": [
+            0.3743612494828872,
+            1.2095782150824146
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.26557608758360585,
+          "identifiable": true,
+          "interval": [
+            -0.4866139455730232,
+            3.1425060542821526
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.07945993295137967,
+          "identifiable": true,
+          "interval": [
+            0.3566135128134798,
+            2.549431927210374
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.354127229172496,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.06296069207597356,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.17261087453861393,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.13039386787521878,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.003566191901428397,
+          "identifiable": true,
+          "interval": [
+            -0.47889075012243654,
+            3.0926304009379124
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.18274498878809814,
+          "identifiable": true,
+          "interval": [
+            0.17729407783177759,
+            1.267476319008878
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.0881042340778213,
+          "identifiable": true,
+          "interval": [
+            0.3759372255666764,
+            1.2146702654510773
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.06807831275886139,
+          "identifiable": true,
+          "interval": [
+            -0.2948470348355031,
+            1.9040937903384978
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.1273614599854786,
+          "identifiable": true,
+          "interval": [
+            0.13468172808377862,
+            0.9628404007456678
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.26364493188197363,
+          "identifiable": true,
+          "interval": [
+            0.5451030704554957,
+            1.7612528003586605
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.15175954604269504,
+          "identifiable": true,
+          "interval": [
+            -0.6413401519727414,
+            4.141713012468802
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.08506356164834618,
+          "identifiable": true,
+          "interval": [
+            0.40855264333620833,
+            2.920745051554735
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.01992564111218459,
+          "identifiable": true,
+          "interval": [
+            0.2868094846229925,
+            0.9266944828242561
+          ],
+          "covered": true
+        }
+      ]
+    },
+    "C-reassoc": {
+      "method": "C-reassoc",
+      "alpha": 0.1,
+      "target_coverage": 0.9,
+      "n_calib_axes": 54,
+      "n_eval_axes": 72,
+      "per_axis_scales": [
+        0.3327329519451386,
+        0.7545712755196611,
+        0.5273035897421404
+      ],
+      "n_intervals": 55,
+      "empirical_coverage": 0.9454545454545454,
+      "coverage_gap": 0.045454545454545414,
+      "abstention_rate": 0.23611111111111116,
+      "selective_mape_identifiable": 0.1467388376475965,
+      "mape_abstained": 0.1478724493242471,
+      "mape_all": 0.14700649596013904,
+      "n_covered": 52,
+      "rows": [
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.17604813705960737,
+          "identifiable": true,
+          "interval": [
+            0.6960307065308705,
+            1.3901826275753393
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.1546839331302501,
+          "identifiable": true,
+          "interval": [
+            0.15067444322622492,
+            1.077172407587648
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.0939626034157687,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.038209546678574104,
+          "identifiable": true,
+          "interval": [
+            1.578528446044652,
+            3.152795993386885
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.10061927002832637,
+          "identifiable": true,
+          "interval": [
+            0.2128676734912914,
+            1.5217921463159378
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.3397719618566118,
+          "identifiable": true,
+          "interval": [
+            0.5654234788934903,
+            1.8269089637626637
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.009164105539043187,
+          "identifiable": true,
+          "interval": [
+            0.7735480066124004,
+            1.545007986426239
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.7584383846618495,
+          "identifiable": true,
+          "interval": [
+            0.02170601745696353,
+            0.15517643591456415
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1200,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.16202940353060757,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.028050859594849577,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.36759993313497047,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.1059660587666009,
+          "identifiable": true,
+          "interval": [
+            0.37134350697033486,
+            1.1998277518414848
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.23908037763722756,
+          "identifiable": true,
+          "interval": [
+            0.462153803251855,
+            0.9230601215150626
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04734840593472405,
+          "identifiable": true,
+          "interval": [
+            0.16055373962047928,
+            1.1477995508138774
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.048843850444676006,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.17107869104931295,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.21041333794062841,
+          "identifiable": true,
+          "interval": [
+            0.08560263130558945,
+            0.6119736730723198
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1201,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.364256900467058,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.04186394451055611,
+          "identifiable": true,
+          "interval": [
+            0.7871963811617689,
+            1.5722678946675601
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.31714877614171305,
+          "identifiable": true,
+          "interval": [
+            0.08066403016306181,
+            0.5766675868581865
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.21761788442889318,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.09281850254670555,
+          "identifiable": true,
+          "interval": [
+            1.137495463707464,
+            2.271920502578769
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.04594543066689792,
+          "identifiable": true,
+          "interval": [
+            0.3179557421302697,
+            2.273067316018255
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.06971417218406593,
+          "identifiable": true,
+          "interval": [
+            0.27558814967985107,
+            0.890437839514844
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.07924309728807492,
+          "identifiable": true,
+          "interval": [
+            0.5742555487921928,
+            1.1469610179967564
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.05142649259648003,
+          "identifiable": true,
+          "interval": [
+            0.19437877887051494,
+            1.3896149389152486
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1202,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.15501489373917005,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.1755273990538026,
+          "identifiable": true,
+          "interval": [
+            0.7465421283597061,
+            1.4910691264922697
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.2945929916958745,
+          "identifiable": true,
+          "interval": [
+            0.09396402011507395,
+            0.6717492867851649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03422078866625271,
+          "identifiable": true,
+          "interval": [
+            0.8098512395991083,
+            2.616666169988699
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.20500464070826632,
+          "identifiable": true,
+          "interval": [
+            0.46648280007248444,
+            0.9317064299586412
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.0035380081426977447,
+          "identifiable": true,
+          "interval": [
+            0.14472367365513408,
+            1.034630323816566
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.07167950784143842,
+          "identifiable": true,
+          "interval": [
+            0.7560187062435278,
+            2.442730807555884
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.13341315479967522,
+          "identifiable": true,
+          "interval": [
+            1.3166729550355543,
+            2.629791834058301
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.11977370481790522,
+          "identifiable": true,
+          "interval": [
+            0.37357259027237544,
+            2.6706724634666545
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1203,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.008144638395034966,
+          "identifiable": true,
+          "interval": [
+            0.2808989386315235,
+            0.907597240039649
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.4102894482668685,
+          "identifiable": true,
+          "interval": [
+            0.6196302816428446,
+            1.2375880043466045
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.06101883914409724,
+          "identifiable": true,
+          "interval": [
+            0.17081578270269585,
+            1.2211629521774567
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.03821425547777268,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.042892138480887486,
+          "identifiable": true,
+          "interval": [
+            1.1627048232719934,
+            2.3222711744529776
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 1.064342041451562,
+          "identifiable": true,
+          "interval": [
+            0.4647245893370848,
+            3.3223185965905144
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.04117092487368435,
+          "identifiable": true,
+          "interval": [
+            0.42776846388601747,
+            1.3821393526453856
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.14885982930196245,
+          "identifiable": true,
+          "interval": [
+            0.6024543986257815,
+            1.2032826009218083
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.0033796144913215017,
+          "identifiable": true,
+          "interval": [
+            0.11649007747022815,
+            0.8327881923564161
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1204,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.09786366180812323,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.372915934302209,
+          "identifiable": true,
+          "interval": [
+            1.1301447275077647,
+            2.257238871913876
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.24899213772588638,
+          "identifiable": true,
+          "interval": [
+            0.1346884039774906,
+            0.9628881267458346
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.09371628933551858,
+          "identifiable": true,
+          "interval": [
+            0.8498434457942758,
+            2.7458828062019243
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.08909262797571908,
+          "identifiable": true,
+          "interval": [
+            1.1322145012574196,
+            2.261372832503234
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.018676567228035804,
+          "identifiable": true,
+          "interval": [
+            0.3360594117459047,
+            2.402490547778708
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.1389966450785246,
+          "identifiable": true,
+          "interval": [
+            0.2815823104976006,
+            0.9098052456041908
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.33094365201082426,
+          "identifiable": true,
+          "interval": [
+            0.8629294267390017,
+            1.7235295607219023
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.06191180350219679,
+          "identifiable": true,
+          "interval": [
+            0.17042843124852736,
+            1.2183937745416529
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1205,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.003138173553209924,
+          "identifiable": true,
+          "interval": [
+            0.36005169000639986,
+            1.1633433779188624
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.03075267712286038,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.08911783443983023,
+          "identifiable": true,
+          "interval": [
+            0.23488248240088863,
+            1.6791761339914633
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.029782143490454282,
+          "identifiable": true,
+          "interval": [
+            0.3743612494828872,
+            1.2095782150824146
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.26557608758360585,
+          "identifiable": true,
+          "interval": [
+            0.886094643665271,
+            1.7697974650438584
+          ],
+          "covered": false
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.07945993295137967,
+          "identifiable": true,
+          "interval": [
+            0.3566135128134798,
+            2.549431927210374
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1206,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.354127229172496,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.06296069207597356,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.17261087453861393,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1206,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.13039386787521878,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 0,
+          "abs_rel": 0.00321780180295703,
+          "identifiable": true,
+          "interval": [
+            0.8717284431505503,
+            1.7411038424889418
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 1,
+          "abs_rel": 0.18428945671290986,
+          "identifiable": true,
+          "interval": [
+            0.1775255943624465,
+            1.2691314319357765
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t0",
+          "axis": 2,
+          "abs_rel": 0.08879664428446377,
+          "identifiable": true,
+          "interval": [
+            0.376176451519381,
+            1.2154432153791843
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 0,
+          "abs_rel": 0.069227394636416,
+          "identifiable": true,
+          "interval": [
+            0.5374762833832077,
+            1.0735017649109362
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 1,
+          "abs_rel": 0.12242002777967151,
+          "identifiable": true,
+          "interval": [
+            0.1340913933488166,
+            0.9586200945402755
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t1",
+          "axis": 2,
+          "abs_rel": 0.021461260177087858,
+          "identifiable": true,
+          "interval": [
+            0.4406314267763602,
+            1.423700170478598
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 0,
+          "abs_rel": 0.027304588575075596,
+          "identifiable": true,
+          "interval": [
+            1.4143739140200653,
+            2.824930029260461
+          ],
+          "covered": true
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 1,
+          "abs_rel": 0.018453360635835688,
+          "identifiable": false,
+          "interval": null,
+          "covered": null
+        },
+        {
+          "scene": 1207,
+          "id": "t2",
+          "axis": 2,
+          "abs_rel": 0.03584746217256421,
+          "identifiable": true,
+          "interval": [
+            0.2912868005257552,
+            0.9411608940393714
+          ],
+          "covered": true
+        }
+      ]
+    }
+  },
+  "caveat": "finite-sample coverage assumes exchangeability; val/test are small synthetic splits (6/8 scenes) and must not be extrapolated to real data"
+}

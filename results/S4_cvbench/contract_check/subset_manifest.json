@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "level": "V",
+    "contract_version": "cvbench-1.0",
+    "benchmark": "CV-Bench",
+    "source": "nyu-visionx/CV-Bench (apache-2.0)",
+    "data_root": "C:\\Users\\JLY\\Desktop\\房屋\\_cvbench_ann",
+    "n_annotations": 2638,
+    "n_subset": 16,
+    "per_task": 4,
+    "seed": 42,
+    "splits": "2D,3D",
+    "has_metric_gt": false,
+    "metric_main_table": "NOT APPLICABLE - accuracy cannot be compared with MAPE",
+    "mode": "mock",
+    "model": null,
+    "revision": null
+  },
+  "items": [
+    {
+      "uid": "2D:img/2D/count/ade20k_242.png",
+      "split": "2D",
+      "task": "Count",
+      "question": "How many animals are in the image?",
+      "choices": [
+        "6",
+        "0",
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "answer_letter": "D",
+      "answer_text": "5",
+      "prompt": "How many animals are in the image? Select from the following choices.\n(A) 6\n(B) 0\n(C) 3\n(D) 5\n(E) 2\n(F) 4",
+      "image_rel": "img/2D/count/ade20k_242.png",
+      "source": "ADE20K",
+      "source_dataset": "ADE20K Validation Set",
+      "bbox": null,
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_165.png",
+      "split": "2D",
+      "task": "Relation",
+      "question": "Considering the relative positions of the wall (annotated by the red box) and the stove in the image provided, where is the wall (annotated by the red box) located with respect to the stove?",
+      "choices": [
+        "left",
+        "right"
+      ],
+      "answer_letter": "B",
+      "answer_text": "right",
+      "prompt": "Considering the relative positions of the wall (annotated by the red box) and the stove in the image provided, where is the wall (annotated by the red box) located with respect to the stove? Select from the following choices.\n(A) left\n(B) right",
+      "image_rel": "img/2D/relation/ade20k_165.png",
+      "source": "ADE20K",
+      "source_dataset": "ADE20K Validation Set",
+      "bbox": null,
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_34.png",
+      "split": "2D",
+      "task": "Relation",
+      "question": "Considering the relative positions of the toy (annotated by the red box) and the picture in the image provided, where is the toy (annotated by the red box) located with respect to the picture?",
+      "choices": [
+        "above",
+        "below"
+      ],
+      "answer_letter": "A",
+      "answer_text": "above",
+      "prompt": "Considering the relative positions of the toy (annotated by the red box) and the picture in the image provided, where is the toy (annotated by the red box) located with respect to the picture? Select from the following choices.\n(A) above\n(B) below",
+      "image_rel": "img/2D/relation/ade20k_34.png",
+      "source": "ADE20K",
+      "source_dataset": "ADE20K Validation Set",
+      "bbox": null,
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_392.png",
+      "split": "2D",
+      "task": "Relation",
+      "question": "Considering the relative positions of the dock and the tree trunk in the image provided, where is the dock located with respect to the tree trunk?",
+      "choices": [
+        "left",
+        "right"
+      ],
+      "answer_letter": "B",
+      "answer_text": "right",
+      "prompt": "Considering the relative positions of the dock and the tree trunk in the image provided, where is the dock located with respect to the tree trunk? Select from the following choices.\n(A) left\n(B) right",
+      "image_rel": "img/2D/relation/ade20k_392.png",
+      "source": "ADE20K",
+      "source_dataset": "ADE20K Validation Set",
+      "bbox": null,
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_444.png",
+      "split": "2D",
+      "task": "Relation",
+      "question": "Considering the relative positions of the buildings (annotated by the red box) and the person in the image provided, where is the buildings (annotated by the red box) located with respect to the person?",
+      "choices": [
+        "above",
+        "below"
+      ],
+      "answer_letter": "A",
+      "answer_text": "above",
+      "prompt": "Considering the relative positions of the buildings (annotated by the red box) and the person in the image provided, where is the buildings (annotated by the red box) located with respect to the person? Select from the following choices.\n(A) above\n(B) below",
+      "image_rel": "img/2D/relation/ade20k_444.png",
+      "source": "ADE20K",
+      "source_dataset": "ADE20K Validation Set",
+      "bbox": null,
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/count/coco_350.png",
+      "split": "2D",
+      "task": "Count",
+      "question": "How many zebras are in the image?",
+      "choices": [
+        "9",
+        "10",
+        "8",
+        "11",
+        "0",
+        "7"
+      ],
+      "answer_letter": "A",
+      "answer_text": "9",
+      "prompt": "How many zebras are in the image? Select from the following choices.\n(A) 9\n(B) 10\n(C) 8\n(D) 11\n(E) 0\n(F) 7",
+      "image_rel": "img/2D/count/coco_350.png",
+      "source": "COCO",
+      "source_dataset": "COCO 2017 Validation Set",
+      "bbox": null,
+      "has_metric_gt": true,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/count/coco_402.png",
+      "split": "2D",
+      "task": "Count",
+      "question": "How many cats are in the image?",
+      "choices": [
+        "2",
+        "1",
+        "4",
+        "3",
+        "0"
+      ],
+      "answer_letter": "B",
+      "answer_text": "1",
+      "prompt": "How many cats are in the image? Select from the following choices.\n(A) 2\n(B) 1\n(C) 4\n(D) 3\n(E) 0",
+      "image_rel": "img/2D/count/coco_402.png",
+      "source": "COCO",
+      "source_dataset": "COCO 2017 Validation Set",
+      "bbox": null,
+      "has_metric_gt": true,
+      "level": "V"
+    },
+    {
+      "uid": "2D:img/2D/count/coco_553.png",
+      "split": "2D",
+      "task": "Count",
+      "question": "How many sandwichs are in the image?",
+      "choices": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "answer_letter": "A",
+      "answer_text": "1",
+      "prompt": "How many sandwichs are in the image? Select from the following choices.\n(A) 1\n(B) 2\n(C) 0\n(D) 3",
+      "image_rel": "img/2D/count/coco_553.png",
+      "source": "COCO",
+      "source_dataset": "COCO 2017 Validation Set",
+      "bbox": null,
+      "has_metric_gt": true,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_sunrgbd_72.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "question": "Which object is closer to the camera taking this photo, the door (highlighted by a red box) or the bag (highlighted by a blue box)?",
+      "choices": [
+        "door",
+        "bag"
+      ],
+      "answer_letter": "B",
+      "answer_text": "bag",
+      "prompt": "Which object is closer to the camera taking this photo, the door (highlighted by a red box) or the bag (highlighted by a blue box)?\n(A) door\n(B) bag",
+      "image_rel": "img/3D/depth/omni3d_sunrgbd_72.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_SUNRGBD",
+      "bbox": [
+        [
+          219.4009399414,
+          183.2521820068,
+          326.359375,
+          230.0077819824
+        ],
+        [
+          28.080657959,
+          144.4697570801,
+          223.7723083496,
+          346.9993896484
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_sunrgbd_102.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "question": "Which object is closer to the camera taking this photo, the tissues (highlighted by a red box) or the chair (highlighted by a blue box)?",
+      "choices": [
+        "tissues",
+        "chair"
+      ],
+      "answer_letter": "A",
+      "answer_text": "tissues",
+      "prompt": "Which object is closer to the camera taking this photo, the tissues (highlighted by a red box) or the chair (highlighted by a blue box)?\n(A) tissues\n(B) chair",
+      "image_rel": "img/3D/depth/omni3d_sunrgbd_102.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_SUNRGBD",
+      "bbox": [
+        [
+          344.7610473633,
+          156.9933319092,
+          510.8919677734,
+          417.9048461914
+        ],
+        [
+          333.0402526855,
+          68.554473877,
+          448.5934448242,
+          274.8990478516
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_nuscenes_71.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "question": "Which object is closer to the camera taking this photo, the bus (highlighted by a red box) or the pedestrian (highlighted by a blue box)?",
+      "choices": [
+        "bus",
+        "pedestrian"
+      ],
+      "answer_letter": "B",
+      "answer_text": "pedestrian",
+      "prompt": "Which object is closer to the camera taking this photo, the bus (highlighted by a red box) or the pedestrian (highlighted by a blue box)?\n(A) bus\n(B) pedestrian",
+      "image_rel": "img/3D/depth/omni3d_nuscenes_71.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_nuScenes",
+      "bbox": [
+        [
+          732.2014160156,
+          459.8525390625,
+          883.8430786133,
+          505.95703125
+        ],
+        [
+          289.0054626465,
+          480.681427002,
+          310.5796203613,
+          542.2261352539
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_nuscenes_110.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "question": "Which object is closer to the camera taking this photo, the car (highlighted by a red box) or the trailer (highlighted by a blue box)?",
+      "choices": [
+        "car",
+        "trailer"
+      ],
+      "answer_letter": "A",
+      "answer_text": "car",
+      "prompt": "Which object is closer to the camera taking this photo, the car (highlighted by a red box) or the trailer (highlighted by a blue box)?\n(A) car\n(B) trailer",
+      "image_rel": "img/3D/depth/omni3d_nuscenes_110.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_nuScenes",
+      "bbox": [
+        [
+          893.3153076172,
+          447.6844482422,
+          959.0111694336,
+          493.199432373
+        ],
+        [
+          863.464050293,
+          416.949432373,
+          1039.7559814453,
+          468.224822998
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_hypersim_155.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "question": "Estimate the real-world distances between objects in this image. Which object is closer to the table (highlighted by a red box), the books (highlighted by a blue box) or the chair (highlighted by a green box)?",
+      "choices": [
+        "books",
+        "chair"
+      ],
+      "answer_letter": "A",
+      "answer_text": "books",
+      "prompt": "Estimate the real-world distances between objects in this image. Which object is closer to the table (highlighted by a red box), the books (highlighted by a blue box) or the chair (highlighted by a green box)?\n(A) books\n(B) chair",
+      "image_rel": "img/3D/distance/omni3d_hypersim_155.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_Hypersim",
+      "bbox": [
+        [
+          286.7371520996,
+          560.4436035156,
+          390.1325073242,
+          604.5689697266
+        ],
+        [
+          551.1689453125,
+          494.5156860352,
+          740.5299682617,
+          740.2178344727
+        ],
+        [
+          278.1915893555,
+          568.6959228516,
+          409.216217041,
+          668.5004882812
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_sunrgbd_90.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "question": "Estimate the real-world distances between objects in this image. Which object is closer to the keyboard (highlighted by a red box), the chair (highlighted by a blue box) or the monitor (highlighted by a green box)?",
+      "choices": [
+        "chair",
+        "monitor"
+      ],
+      "answer_letter": "B",
+      "answer_text": "monitor",
+      "prompt": "Estimate the real-world distances between objects in this image. Which object is closer to the keyboard (highlighted by a red box), the chair (highlighted by a blue box) or the monitor (highlighted by a green box)?\n(A) chair\n(B) monitor",
+      "image_rel": "img/3D/distance/omni3d_sunrgbd_90.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_SUNRGBD",
+      "bbox": [
+        [
+          190.6019439697,
+          123.5302200317,
+          278.5526428223,
+          229.6302185059
+        ],
+        [
+          414.6690979004,
+          192.9956359863,
+          619.5540771484,
+          319.6397705078
+        ],
+        [
+          510.5891113281,
+          265.2809753418,
+          691.1633300781,
+          337.347076416
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_sunrgbd_166.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "question": "Estimate the real-world distances between objects in this image. Which object is closer to the printer (highlighted by a red box), the sofa (highlighted by a blue box) or the table (highlighted by a green box)?",
+      "choices": [
+        "sofa",
+        "table"
+      ],
+      "answer_letter": "B",
+      "answer_text": "table",
+      "prompt": "Estimate the real-world distances between objects in this image. Which object is closer to the printer (highlighted by a red box), the sofa (highlighted by a blue box) or the table (highlighted by a green box)?\n(A) sofa\n(B) table",
+      "image_rel": "img/3D/distance/omni3d_sunrgbd_166.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_SUNRGBD",
+      "bbox": [
+        [
+          28.866859436,
+          131.441696167,
+          248.934967041,
+          255.6572265625
+        ],
+        [
+          294.3556213379,
+          222.1422576904,
+          552.3385009766,
+          504.2159423828
+        ],
+        [
+          284.50390625,
+          72.7683029175,
+          569.6520996094,
+          304.0434570312
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_nuscenes_169.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "question": "Estimate the real-world distances between objects in this image. Which object is closer to the traffic cone (highlighted by a red box), the bus (highlighted by a blue box) or the trailer (highlighted by a green box)?",
+      "choices": [
+        "bus",
+        "trailer"
+      ],
+      "answer_letter": "B",
+      "answer_text": "trailer",
+      "prompt": "Estimate the real-world distances between objects in this image. Which object is closer to the traffic cone (highlighted by a red box), the bus (highlighted by a blue box) or the trailer (highlighted by a green box)?\n(A) bus\n(B) trailer",
+      "image_rel": "img/3D/distance/omni3d_nuscenes_169.jpg",
+      "source": "Omni3D",
+      "source_dataset": "Omni3D_nuScenes",
+      "bbox": [
+        [
+          940.2839355469,
+          387.0618896484,
+          1190.548828125,
+          576.6159057617
+        ],
+        [
+          582.6430664062,
+          464.7164611816,
+          665.0280761719,
+          584.4124145508
+        ],
+        [
+          601.0603637695,
+          521.8948974609,
+          614.4689331055,
+          552.3178710938
+        ]
+      ],
+      "has_metric_gt": false,
+      "level": "V"
+    }
+  ],
+  "missing_images": [
+    {
+      "uid": "2D:img/2D/count/ade20k_242.png",
+      "reason": "image img/2D/count/ade20k_242.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_165.png",
+      "reason": "image img/2D/relation/ade20k_165.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_34.png",
+      "reason": "image img/2D/relation/ade20k_34.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    }
+  ]
+}

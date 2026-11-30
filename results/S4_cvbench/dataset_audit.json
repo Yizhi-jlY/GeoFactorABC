@@ -1,0 +1,47 @@
+{
+  "source": "nyu-visionx/CV-Bench (apache-2.0), annotations jsonl",
+  "files": {
+    "test_2d.jsonl": {
+      "bytes": 820585,
+      "sha256": "f9c02a098935191cf0e53bfa8fa2458a71828fdc2df63c251516b1e242de3e43"
+    },
+    "test_3d.jsonl": {
+      "bytes": 1069448,
+      "sha256": "4e9156cefa59ad5d674f21a5c4e57c71de8c64ee3e5337e5f0ac7e3c6646c023"
+    }
+  },
+  "n_records": 2638,
+  "by_split_task": {
+    "2D/Count": 788,
+    "2D/Relation": 650,
+    "3D/Depth": 600,
+    "3D/Distance": 600
+  },
+  "by_source": {
+    "ADE20K": 633,
+    "COCO": 805,
+    "Omni3D": 1200
+  },
+  "n_choices_distribution": {
+    "2": 1850,
+    "4": 493,
+    "5": 156,
+    "6": 139
+  },
+  "n_records_with_target_size": 805,
+  "target_size_semantics": "pixel target area (2D bbox-ish), NOT metres; verified sample values are floats like 283.0",
+  "target_size_examples": [
+    6.0,
+    35.0,
+    37.0,
+    52.0,
+    53.0,
+    56.0,
+    61.0,
+    63.0
+  ],
+  "n_records_with_bbox": 1200,
+  "has_metric_size_gt_m": false,
+  "level": "V",
+  "metric_main_table": "NOT APPLICABLE: no absolute size in metres, no pose, no depth, no mask"
+}

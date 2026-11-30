@@ -11,9 +11,10 @@ dist/
 results/**/overlay_*/
 results/**/*.png
 !results/**/frame.png
-data/
-datasets/
-models/
+# Only ignore top-level dataset/weight folders; geofactor/data/*.py is SOURCE CODE.
+/data/
+/datasets/
+/models/
 *.log
 .DS_Store
 .idea/

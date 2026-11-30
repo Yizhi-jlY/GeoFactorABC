@@ -1,0 +1,19 @@
+{
+  "status": "BLOCKED",
+  "reason": "CV-Bench images not available",
+  "examples": [
+    {
+      "uid": "2D:img/2D/count/ade20k_242.png",
+      "reason": "image img/2D/count/ade20k_242.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_165.png",
+      "reason": "image img/2D/relation/ade20k_165.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_34.png",
+      "reason": "image img/2D/relation/ade20k_34.png missing AND test_2d.parquet not downloaded (dataset is annotations-only; Level-V evaluation is BLOCKED)"
+    }
+  ],
+  "action": "finish deploy/download_cvbench.sh and run build_img.py"
+}

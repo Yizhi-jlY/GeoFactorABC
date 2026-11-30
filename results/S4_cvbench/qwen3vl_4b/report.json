@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "level": "V",
+    "contract_version": "cvbench-1.0",
+    "benchmark": "CV-Bench",
+    "source": "nyu-visionx/CV-Bench (apache-2.0)",
+    "data_root": "/tmp/data/CV-Bench",
+    "n_annotations": 2638,
+    "n_subset": 20,
+    "per_task": 5,
+    "seed": 42,
+    "splits": "2D,3D",
+    "has_metric_size_gt_m": false,
+    "target_size_is_pixel_area": true,
+    "metric_main_table": "NOT APPLICABLE - accuracy cannot be compared with MAPE",
+    "mode": "qwen",
+    "model": "/home/jlyao/local/geofactor/models/Qwen3-VL-4B-Instruct-ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "revision": null,
+    "elapsed_s": 18.4
+  },
+  "score": {
+    "n": 20,
+    "n_parsed": 19,
+    "accuracy": 0.7,
+    "random_baseline": 0.4225,
+    "by_task": {
+      "2D/Count": {
+        "n": 5,
+        "accuracy": 0.4
+      },
+      "2D/Relation": {
+        "n": 5,
+        "accuracy": 0.8
+      },
+      "3D/Depth": {
+        "n": 5,
+        "accuracy": 0.8
+      },
+      "3D/Distance": {
+        "n": 5,
+        "accuracy": 0.8
+      }
+    },
+    "level": "V",
+    "contract_version": "cvbench-1.0",
+    "has_metric_size_gt_m": false,
+    "target_size_is_pixel_area": true
+  },
+  "records": [
+    {
+      "uid": "2D:img/2D/count/ade20k_242.png",
+      "split": "2D",
+      "task": "Count",
+      "gold": "D",
+      "pred_letter": "C",
+      "correct": false,
+      "choices": [
+        "6",
+        "0",
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "response": {
+        "answer": "C"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_165.png",
+      "split": "2D",
+      "task": "Relation",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "left",
+        "right"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_234.png",
+      "split": "2D",
+      "task": "Relation",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "above",
+        "below"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_34.png",
+      "split": "2D",
+      "task": "Relation",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "above",
+        "below"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_392.png",
+      "split": "2D",
+      "task": "Relation",
+      "gold": "B",
+      "pred_letter": null,
+      "correct": false,
+      "choices": [
+        "left",
+        "right"
+      ],
+      "response": {
+        "answer": "right"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/relation/ade20k_444.png",
+      "split": "2D",
+      "task": "Relation",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "above",
+        "below"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/count/coco_260.png",
+      "split": "2D",
+      "task": "Count",
+      "gold": "B",
+      "pred_letter": "C",
+      "correct": false,
+      "choices": [
+        "11",
+        "9",
+        "10",
+        "8",
+        "0",
+        "12"
+      ],
+      "response": {
+        "answer": "C"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/count/coco_350.png",
+      "split": "2D",
+      "task": "Count",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "9",
+        "10",
+        "8",
+        "11",
+        "0",
+        "7"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/count/coco_402.png",
+      "split": "2D",
+      "task": "Count",
+      "gold": "B",
+      "pred_letter": "A",
+      "correct": false,
+      "choices": [
+        "2",
+        "1",
+        "4",
+        "3",
+        "0"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "2D:img/2D/count/coco_553.png",
+      "split": "2D",
+      "task": "Count",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "1",
+        "2",
+        "0",
+        "3"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_hypersim_190.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "table",
+        "bookcase"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_sunrgbd_72.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "door",
+        "bag"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_sunrgbd_102.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "tissues",
+        "chair"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_nuscenes_71.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "gold": "B",
+      "pred_letter": "A",
+      "correct": false,
+      "choices": [
+        "bus",
+        "pedestrian"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/depth/omni3d_nuscenes_110.jpg",
+      "split": "3D",
+      "task": "Depth",
+      "gold": "A",
+      "pred_letter": "A",
+      "correct": true,
+      "choices": [
+        "car",
+        "trailer"
+      ],
+      "response": {
+        "answer": "A"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_hypersim_155.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "gold": "A",
+      "pred_letter": "B",
+      "correct": false,
+      "choices": [
+        "books",
+        "chair"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_sunrgbd_90.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "chair",
+        "monitor"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_sunrgbd_166.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "sofa",
+        "table"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_nuscenes_74.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "pedestrian",
+        "traffic cone"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    },
+    {
+      "uid": "3D:img/3D/distance/omni3d_nuscenes_169.jpg",
+      "split": "3D",
+      "task": "Distance",
+      "gold": "B",
+      "pred_letter": "B",
+      "correct": true,
+      "choices": [
+        "bus",
+        "trailer"
+      ],
+      "response": {
+        "answer": "B"
+      },
+      "error": null
+    }
+  ]
+}
