@@ -139,6 +139,13 @@ python scripts/run_cvbench_eval.py --data-root /tmp/data/CV-Bench --out <out> --
    （resumed 2 + appended 2 = 4 项）→ 与一次性对照 `rows_equal_excluding_elapsed: true`，
    两方法 MAPE 逐位一致。**该演示只验证恢复正确性，不是新实验成绩。**
 5. **单测**：ABC 38 → **43 项**、ABCD 45 → **50 项**全通过；共享文件一致。
+6. **推送通道（运维事实）**：本地 `HTTPS_PROXY=127.0.0.1:64009` 对 GitHub 返回
+   `CONNECT tunnel failed, response 502`（`Retry-After: 1`，非认证问题），
+   `git push` 连续失败；改由 lf2（到 github.com HTTP 200、`~/local/bin/gh` 已认证
+   账号 Yizhi-jlY，含 `repo` / `workflow` scope）以 `git bundle create origin/main..main`
+   增量方式推送，`git ls-remote refs/heads/main` 已验证远端 head 更新。
+   **该 bundle + lf2 通道可作为本地代理故障时的标准备选**；本地 remote-tracking
+   ref 需相应 `git update-ref` 同步。
 
 ## 未完成 / 阻塞（不得标为完成）
 
