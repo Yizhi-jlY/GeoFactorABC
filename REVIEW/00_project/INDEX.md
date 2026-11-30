@@ -26,3 +26,8 @@
 - [P0 合成结果图](P0_visual.png)
 - [本地看板 HTTP 测试](dashboard_check.log)
 - [P1 拟冻结设置](../../configs/p1_proposed.json)
+
+## P1 管线条目（2026-11-30 增补）
+- [P1_pipeline](P1_pipeline/INDEX.md)：多视图合成集（24 场景）、A/B/C 与两基线对照、每轴误差与 CI。
+- 结果事实表：`results/P1_synthetic/table.md`；原始 summary/manifest 同目录。
+- 结论：H1/H2/H3 未获支持（负结果），原因与下一步已列。
