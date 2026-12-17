@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project_id": "GeoFactorABC",
+  "project_id": "geofactor_abc",
   "task_id": "B_evidence",
   "title": "B｜观测信息和 Qwen",
   "task_type": "model",

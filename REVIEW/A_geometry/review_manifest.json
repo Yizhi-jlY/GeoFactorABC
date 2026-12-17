@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project_id": "GeoFactorABC",
+  "project_id": "geofactor_abc",
   "task_id": "A_geometry",
   "title": "A｜几何逆问题",
   "task_type": "math",

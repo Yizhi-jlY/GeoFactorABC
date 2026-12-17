@@ -19,8 +19,8 @@ contract, and renders an offline HTML board (relative image paths only).
 
 Usage:
   python deploy/scan_realestate.py \
-    --source "C:/Users/JLY/Desktop/房屋/华师大_长度面积类_特征识别素材包_20261124/房源素材" \
-    --summary "C:/Users/JLY/Desktop/房屋/华师大_长度面积类_特征识别素材包_20261124/汇总表" \
+    --source "C:/Users/JLY/Desktop/房屋/00_data/huashida_material_20261124/房源素材" \
+    --summary "C:/Users/JLY/Desktop/房屋/00_data/huashida_material_20261124/汇总表" \
     --out "C:/Users/JLY/Desktop/房屋/realestate_scan"
 """
 import argparse

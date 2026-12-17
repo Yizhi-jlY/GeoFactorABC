@@ -2,8 +2,8 @@
 
 | 项目 | 源码目录 | 本地看板 |
 |---|---|---|
-| GeoFactorABC | `~/Desktop/GeoFactorABC` | `http://127.0.0.1:8765/` |
-| GeoFactorABCD | `~/Desktop/GeoFactorABCD` | `http://127.0.0.1:8766/` |
+| geofactor_abc | `~/Desktop/01_geofactor/geofactor_abc` | `http://127.0.0.1:8765/` |
+| geofactor_abcd_v3_5 | `~/Desktop/01_geofactor/geofactor_abcd_v3_5` | `http://127.0.0.1:8766/` |
 
 ## 环境、数据和权重
 
@@ -30,13 +30,13 @@ export CUDA_DEVICE_ORDER=PCI_BUS_ID CUDA_VISIBLE_DEVICES=3 HF_HUB_OFFLINE=1
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
 RUN=$(mktemp -d "$ROOT/runs/qwen3vl-repro.XXXXXXXX")
 
-cd ~/Desktop/GeoFactorABC
+cd ~/Desktop/01_geofactor/geofactor_abc
 "$PY" scripts/qwen_smoke.py --scene "$DATASET/test/s1200" \
   --model "$MODEL" --revision "$REV" --out "$RUN/smoke"
 "$PY" scripts/run_qwen_evidence.py --dataset "$DATASET" --limit 4 \
   --model "$MODEL" --revision "$REV" --out "$RUN/abc-b"
 
-cd ~/Desktop/GeoFactorABCD
+cd ~/Desktop/01_geofactor/geofactor_abcd_v3_5
 "$PY" scripts/run_qwen_evidence.py --dataset "$DATASET" --limit 4 --config configs/p0_abcd.json \
   --model "$MODEL" --revision "$REV" --out "$RUN/abcd-b"
 "$PY" scripts/run_d_line.py --dataset "$DATASET" --limit 4 \

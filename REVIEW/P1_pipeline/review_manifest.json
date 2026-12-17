@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project_id": "GeoFactorABC",
+  "project_id": "geofactor_abc",
   "task_id": "P1_pipeline",
   "title": "P1 · lf2 Qwen3-VL 零样本实测",
   "task_type": "other",

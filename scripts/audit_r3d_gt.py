@@ -18,7 +18,7 @@ within 1 cm. If that check fails the audit aborts rather than publishing fake GT
 
 Usage (on lf2):
   python scripts/audit_r3d_gt.py --root /tmp/data/public/facebook_r3d-bench \
-      --out ~/Desktop/GeoFactorABC/results/S5_r3d_gt/gt_size_audit.json
+      --out ~/Desktop/01_geofactor/geofactor_abc/results/S5_r3d_gt/gt_size_audit.json
 """
 import argparse
 import collections

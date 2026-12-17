@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "project_id": "GeoFactorABC",
+  "project_id": "geofactor_abc",
   "task_id": "C_feedback",
   "title": "C｜离散连续几何反馈",
   "task_type": "code",

@@ -111,7 +111,7 @@ grep -rn 'metric_scale' /tmp/data/r3d_official_code/r3d
 sed -n '1,125p' /tmp/data/r3d_official_code/r3d/data_gen/extractor/object_info.py
 
 # 交叉验证 + 重生成审计
-cd ~/Desktop/GeoFactorABCD
+cd ~/Desktop/01_geofactor/geofactor_abcd_v3_5
 .venv/bin/python scripts/audit_r3d_gt.py \
   --root /tmp/data/public/facebook_r3d-bench \
   --out results/S5_r3d_gt/gt_size_audit.json

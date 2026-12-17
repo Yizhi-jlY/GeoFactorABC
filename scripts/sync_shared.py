@@ -1,10 +1,10 @@
-"""Keep the code shared with GeoFactorABC in sync.
+"""Keep the code shared with geofactor_abc in sync.
 
-GeoFactorABCD is a superset of the ABC core: the four modules below must stay byte-identical
+geofactor_abcd_v3_5 is a superset of the ABC core: the four modules below must stay byte-identical
 so that a result produced in one repo can be reproduced in the other. D-specific files
 (`geofactor/sketch/*`) and `docs/10..13` are never touched.
 
-Usage:  python scripts/sync_shared.py --abc ../GeoFactorABC [--check]
+Usage:  python scripts/sync_shared.py --abc ../geofactor_abc [--check]
 """
 import argparse
 import filecmp
@@ -44,7 +44,7 @@ SHARED_DIRS = ["docs/papers"]
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--abc", default="../GeoFactorABC")
+    ap.add_argument("--abc", default="../geofactor_abc")
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     src_root = Path(a.abc).resolve()

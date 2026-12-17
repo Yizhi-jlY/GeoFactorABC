@@ -70,7 +70,7 @@ Level-V 的统一性由 `geofactor/data/cvbench.py`（契约版本 `cvbench-1.0`
   与 jsonl 的 1:1 覆盖校验）。
 - 输出（**已执行**）：`results/S4_cvbench/qwen3vl_4b/report.json`（总体/分层 accuracy
   + 逐题响应）、`table.md`、`qwen_calls.jsonl`（每次调用的原始响应与耗时）。
-  该目录由 lf2 运行后拉回本地，与服务器 `~/Desktop/GeoFactorABC/results/S4_cvbench/qwen3vl_4b/` 同源。
+  该目录由 lf2 运行后拉回本地，与服务器 `~/Desktop/01_geofactor/geofactor_abc/results/S4_cvbench/qwen3vl_4b/` 同源。
 
 ## 06 · 结果（如实，不填充未运行项）
 

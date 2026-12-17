@@ -9,7 +9,7 @@
 
 ## 项目入口
 
-课题 GeoFactorABC，用户决定 A/B/C 均开展且自行检查。本轮工作流 v2.2 的项目级 INDEX 在 REVIEW/00_project/INDEX.md。新 Agent 应先读 README、AGENTS.md、docs/00/01/02/03/04/05/06/07，然后运行 P0。NumPy/SciPy 核心已经验证，SAM 与真实数据仍待验证。
+课题 geofactor_abc，用户决定 A/B/C 均开展且自行检查。本轮工作流 v2.2 的项目级 INDEX 在 REVIEW/00_project/INDEX.md。新 Agent 应先读 README、AGENTS.md、docs/00/01/02/03/04/05/06/07，然后运行 P0。NumPy/SciPy 核心已经验证，SAM 与真实数据仍待验证。
 ## 立即任务
 已完成 checkpoint 推理和图像处理器检查。训练阶段还需验证 assistant token 掩码及两步 LoRA。数据工作包括在 ARKitScenes、3D-FRONT 选择有真值的公开 split，随后推进 A 的相机与户型输入、B 的标签校准和 C 的独立 guard 对照。接口见 06，基线与原文见 04。
 ## 状态
@@ -26,10 +26,10 @@
 2. 测试 9 → 23 全通过；P0 数值与 `results/P0_synthetic/run.json` 完全一致（可复现）。
 3. P1 受控合成集 24 场景（10/6/8），结果见 `REVIEW/P1_pipeline/INDEX.md`：A 18.8%、B 19.1%、C 20.9%，
    未超过 depth_box 15.4% 与 category_prior 12.2% → **负结果**，已定位到深度轴不可辨识等问题。
-4. 部署：`deploy/setup_server.sh`、`deploy/run_on_server.sh`、systemd 单元；已同步至服务器 `~/Desktop/GeoFactorABC`，看板 :8765 可用。
+4. 部署：`deploy/setup_server.sh`、`deploy/run_on_server.sh`、systemd 单元；已同步至服务器 `~/Desktop/01_geofactor/geofactor_abc`，看板 :8765 可用。
 5. Qwen：`providers/qwen.py` 重写（严格 JSON 抽取、重试、调用日志、MockVL 仅测试）、`providers/plan_reader.py`、
    `scripts/run_qwen_evidence.py`、`scripts/build_sft_data.py`、`scripts/train_qwen_sft.py` 重写（梯度累积/显存记录）。
-6. GitHub：https://github.com/Yizhi-jlY/GeoFactorABC （CI 模板在 `deploy/ci/ci.yml`，需带 workflow scope 的 token 才能启用）。
+6. GitHub：https://github.com/Yizhi-jlY/geofactor_abc （CI 模板在 `deploy/ci/ci.yml`，需带 workflow scope 的 token 才能启用）。
 
 ## 未完成
 - GPU：LoRA 和正式训练仍待执行。已完成的推理验收见本文开头。

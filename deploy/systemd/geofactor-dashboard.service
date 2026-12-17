@@ -4,7 +4,7 @@ After=network.target
 
 [Service]
 Type=simple
-WorkingDirectory=%h/Desktop/GeoFactorABC
+WorkingDirectory=%h/Desktop/01_geofactor/geofactor_abc
 ExecStart=%h/.venvs/geofactor/bin/python REVIEW/_project_dashboard/start_dashboard.py
 Restart=on-failure
 Environment=HOST=127.0.0.1
